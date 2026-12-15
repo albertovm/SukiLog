@@ -1,6 +1,8 @@
 # SukiLog
 
-Aplicação web para análise de lutas de Kendo/Iaido, baseada no fluxo do SukiLog original: cadastro de evento, atletas e lutas e marcações de golpe (waza), movimento e distância.
+Versão web aprimorada do VideoK para análise técnico-tática de lutas de Kendo/Iaido, preservando o conhecimento específico do projeto de origem e adaptando o fluxo para vídeos do YouTube e arquivos XML. O SukiLog oferece cadastro de evento, atletas e lutas e marcações de golpe (waza), movimento e distância.
+
+A referência do projeto de origem é a [dissertação de Ian Renon Louzada sobre o VideoK](https://sappg.ufes.br/tese_drupal//tese_13352_Disserta%E7%E3o%20-%20final.pdf).
 
 ## Executar
 
@@ -21,7 +23,7 @@ Cadastre os atletas na aba Cadastros e crie uma luta com um endereço `youtube.c
 - Player web com reprodução, pausa, salto de cinco segundos e atalho de espaço.
 - Cadastro de evento, local, atletas, academias, idade e gênero.
 - Cadastro de lutas, fase, data, atletas e URL do YouTube.
-- Botão **Salvar momento** registra somente o instante do vídeo (com precisão de milissegundos) e cria um item pendente, sem interromper a reprodução nem abrir formulário.
+- Botão **Salvar momento** registra somente o instante do vídeo (com precisão decimal de milissegundos) e cria um item pendente, sem interromper a reprodução nem abrir formulário.
 - Depois, clique em qualquer momento da lista para classificá-lo como golpe, movimento ou distância e, se desejar, preencher atleta, técnica e resultado.
 - Revisão com velocidade reduzida, saltos curtos aproximados, loop local de 2 segundos e retomar no tempo do momento selecionado. O player do YouTube não garante avanço exato por quadro; o controle de 1/30 s é apenas uma busca aproximada.
 - Filtros de momentos por golpe/movimento/distância, atleta e estado pendente/revisado.
@@ -31,3 +33,7 @@ Cadastre os atletas na aba Cadastros e crie uma luta com um endereço `youtube.c
 - Persistência XML no servidor e download de cópia pelo botão de exportação.
 
 Os controles de edição avançada do VLC (equalizador, codecs, dispositivos nativos e logs LibVLC) não têm equivalente no player de navegador e ficam fora desta versão.
+
+## Manual
+
+Consulte [MANUAL_SukiLog.md](MANUAL_SukiLog.md) para as instruções de uso, a relação com o projeto VideoK e o protocolo de análise adaptado.
