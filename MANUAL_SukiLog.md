@@ -67,9 +67,12 @@ Depois de percorrer a luta, revise os itens pendentes um por um:
 
 1. Clique no tempo da linha para buscar aquele instante no vídeo.
 2. Dê duplo clique na linha para abrir **Análise do momento**.
-3. Escolha o tipo: **Golpe**, **Movimento** ou **Distância**. Se ainda não for possível decidir, deixe sem tipo e retorne depois.
-4. Quando aplicável, indique o atleta, a técnica e o resultado. Use a anotação técnica para registrar contexto observável, como preparação, oportunidade (*suki*), ma-ai, deslocamento, postura ou motivo da decisão.
-5. Marque **Momento revisado** quando tiver concluído a avaliação e salve.
+3. Escolha o tipo: **Golpe**, **Movimento** ou **Distância**. O formulário mostra campos próprios para detalhar a categoria escolhida. Se ainda não for possível decidir, deixe sem tipo e retorne depois.
+4. Para **Golpe**, selecione o padrão técnico (*Shikake*, *Oji* ou *Hansoku*), o waza e o alvo/ocorrência (Men, Kote, Do, Tsuki ou Hansoku). As opções de waza dependem do padrão selecionado. Essas opções reproduzem o catálogo que está cadastrado no código VideoK.
+5. Para **Movimento**, registre a família (Ashi-sabaki, Tai-sabaki ou Seme/transição), o movimento específico e a direção. A lista de Ashi-sabaki inclui Okuri-ashi, Ayumi-ashi, Hiraki-ashi, Tsugi-ashi, Fumikomi-ashi e Suri-ashi.
+6. Para **Distância**, registre a faixa de ma-ai (Tō-ma, Issoku-ittō-no-ma-ai, Chika-ma ou Tsuba-zeriai) e a dinâmica observada (aproximação, manutenção/controle, afastamento, ruptura/abertura ou transição). O ma-ai é relacional e muda durante a luta; avalie conforme o vídeo, não como medida fixa em metros.
+7. Indique o atleta quando for possível atribuir uma ação individual. Em registros de distância, use a nota para esclarecer a relação entre os dois atletas. Preencha técnica/observação complementar e resultado quando forem pertinentes.
+8. Marque **Momento revisado** quando tiver concluído a avaliação e salve.
 
 Uma marcação é um ponto de referência no tempo. Em uma análise observacional, a categoria precisa ter um significado estável: combine previamente o que contará como golpe, movimento ou mudança de distância e aplique o mesmo critério a todas as lutas. Não transforme uma impressão retrospectiva em fato sem evidência suficiente no vídeo; use a nota para explicar casos duvidosos.
 
@@ -82,6 +85,8 @@ Uma marcação é um ponto de referência no tempo. Em uma análise observaciona
 - Preserve o projeto original e use cópia/XML separado para uma nova rodada de codificação, se precisar comparar avaliações sem apagar o histórico.
 - Ao relatar resultados, informe quais vídeos foram analisados, como as categorias foram definidas e quem realizou a codificação. O software organiza os dados; não prova por si só a confiabilidade da análise.
 
+O código legado do VideoK continha o catálogo de padrões técnicos, waza e alvos; as tabelas reservadas a movimentos e distâncias não tinham categorias preenchidas. Por isso, o SukiLog conserva o catálogo original dos golpes e oferece uma estrutura complementar de movimento e ma-ai para tornar essas duas dimensões analisáveis. Os termos e faixas de ma-ai e as classes de movimentação são referências de Kendô; ajuste as definições operacionais ao protocolo do seu dojo ou estudo.
+
 A dissertação de referência avaliou repetibilidade intra-avaliador (duas coletas pelo mesmo avaliador) e concordância entre avaliadores. Essa é uma orientação metodológica possível para pesquisas e avaliações sistemáticas; o SukiLog não calcula automaticamente correlação, concordância ou validade estatística.
 
 ## 6. Revisar e comparar
@@ -89,7 +94,7 @@ A dissertação de referência avaliou repetibilidade intra-avaliador (duas cole
 - Clique no tempo para voltar ao momento correspondente.
 - Use velocidade reduzida, quando oferecida pelo YouTube, para observar a sequência. A disponibilidade e as velocidades variam conforme o vídeo.
 - **Loop ±1s** repete um trecho de aproximadamente dois segundos em torno do momento selecionado.
-- Marque dois itens na coluna de comparação e escolha **Comparar selecionados**. O player mostra um tempo por vez; use **Alternar momento** para alternar entre A e B. Não há reprodução simultânea sincronizada.
+- Marque dois itens na coluna **Compare selecionados** e escolha **Comparar selecionados**. O player mostra um tempo por vez; use **Alternar momento** para alternar entre A e B. Não há reprodução simultânea sincronizada.
 - Os filtros permitem concentrar a revisão em golpes, movimentos, distâncias, atletas ou estados pendentes/revisados.
 
 ## 7. Anotações visuais e medidas
@@ -118,3 +123,8 @@ Não edite o XML manualmente enquanto o projeto estiver aberto no aplicativo, po
 O SukiLog parte do **VideoK**, projeto de programa computacional para análise técnico-tática de vídeo no kendô desenvolvido no contexto da pesquisa abaixo. O manual e a interface atuais descrevem a versão web aprimorada: mantém o domínio de análise do projeto de origem e o reorganiza para trabalhar com links do YouTube, marcação em duas passadas e persistência XML. As categorias e conclusões continuam sob responsabilidade do analista; a adaptação de plataforma não substitui o método nem a avaliação especializada.
 
 LOUZADA, Ian Renon. *Desenvolvimento de um programa computacional para análise técnico-tática de vídeo no kendô*. Dissertação (Mestrado em Educação Física) — Universidade Federal do Espírito Santo, 2019. [Acessar diretamente o PDF da dissertação](https://sappg.ufes.br/tese_drupal//tese_13352_Disserta%E7%E3o%20-%20final.pdf). A descrição do estudo registra o desenvolvimento de uma metodologia de análise técnico-tática, duas coletas pelo mesmo avaliador e comparação com coleta independente de um segundo avaliador em lutas do 15º Campeonato Japonês de Kendô. Este manual reaproveita a ênfase em critérios consistentes e verificação da reprodutibilidade, adaptando-a às funções do SukiLog.
+
+### Referências terminológicas complementares
+
+- [Kendo America — Japanese-English Dictionary](https://www.kendo-usa.org/reference/j_e_dictionary.htm): termos de distância como *tō-ma* e conceitos de movimentação corporal.
+- [Kendo Club at the University of Michigan — Japanese pronunciations and definitions](https://michigankendo.com/resources/kendo-japanese-pronunciations-and-definitions): glossário de *ashi-sabaki*, deslocamentos e direções.
