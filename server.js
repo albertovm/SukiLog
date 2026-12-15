@@ -22,13 +22,13 @@ function parseData(xml) {
     location: unesc((xml.match(/<location>([\s\S]*?)<\/location>/) || [,''])[1]),
     athletes: list('athlete',['name','academy','gender','age']),
     fights: list('fight',['date','phase','athleteA','athleteB','video','scalePixels','scaleLength']),
-    marks: list('mark',['fightId','time','type','athleteId','technique','result','reviewed','note','annotation'])
+    marks: list('mark',['fightId','time','type','athleteId','technicalPattern','waza','target','movementFamily','movement','movementDirection','maai','distanceAction','technique','result','reviewed','note','annotation'])
   };
 }
 function readData(file = activeFile) { return parseData(fs.readFileSync(safeFile(file), 'utf8')); }
 function writeData(d, file = activeFile) {
   const records = (tag, arr, fields) => arr.map(x => `  <${tag} id="${esc(x.id)}">\n${fields.map(f=>`    <${f}>${esc(x[f] || '')}</${f}>`).join('\n')}\n  </${tag}>`).join('\n');
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<sukilog version="1">\n  <event>${esc(d.event)}</event>\n  <location>${esc(d.location)}</location>\n  <athletes>\n${records('athlete',d.athletes,['name','academy','gender','age'])}\n  </athletes>\n  <fights>\n${records('fight',d.fights,['date','phase','athleteA','athleteB','video','scalePixels','scaleLength'])}\n  </fights>\n  <marks>\n${records('mark',d.marks,['fightId','time','type','athleteId','technique','result','reviewed','note','annotation'])}\n  </marks>\n</sukilog>\n`;
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<sukilog version="1">\n  <event>${esc(d.event)}</event>\n  <location>${esc(d.location)}</location>\n  <athletes>\n${records('athlete',d.athletes,['name','academy','gender','age'])}\n  </athletes>\n  <fights>\n${records('fight',d.fights,['date','phase','athleteA','athleteB','video','scalePixels','scaleLength'])}\n  </fights>\n  <marks>\n${records('mark',d.marks,['fightId','time','type','athleteId','technicalPattern','waza','target','movementFamily','movement','movementDirection','maai','distanceAction','technique','result','reviewed','note','annotation'])}\n  </marks>\n</sukilog>\n`;
   fs.mkdirSync(dataDir, { recursive: true }); const target=safeFile(file),tmp=target+'.tmp';fs.writeFileSync(tmp,xml);fs.renameSync(tmp,target);
 }
 function listFiles() { fs.mkdirSync(dataDir,{recursive:true});return fs.readdirSync(dataDir).filter(n=>/^[\p{L}\p{N} _.-]+\.xml$/u.test(n)&&!n.startsWith('.')).map(name=>{try{const d=readData(name);return{name,event:d.event,location:d.location,athletes:d.athletes.length,fights:d.fights.length}}catch{return{name,event:'Arquivo XML inválido',location:'',athletes:0,fights:0}}}).sort((a,b)=>a.name.localeCompare(b.name)); }
