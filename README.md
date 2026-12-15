@@ -10,7 +10,7 @@ Requer Node.js 18 ou mais recente. No diretório do projeto:
 npm start
 ```
 
-Abra http://localhost:3000. O servidor cria e atualiza `data/SukiLog.xml` automaticamente. A tela inicial lista os projetos XML existentes; você pode abrir um projeto ou digitar um nome para criar outro arquivo XML. O projeto ativo é lembrado ao recarregar a página.
+Abra http://localhost:3000. O servidor cria e atualiza `data/SukiLog.xml` automaticamente. A tela inicial lista os projetos XML existentes; use **Escolher arquivo** para abrir o seletor da pasta `data/`, importe um XML externo para essa mesma pasta ou digite um nome para criar outro arquivo. O projeto ativo é lembrado ao recarregar a página.
 
 ## Vídeos do YouTube
 
