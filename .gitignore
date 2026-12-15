@@ -1,0 +1,10 @@
+/target/
+/junk/
+/stderr.log
+/stdout.log
+
+# Runtime/local data
+*.db
+*.sqlite
+data/.active
+data/*.tmp

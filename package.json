@@ -1,0 +1,8 @@
+{
+  "name": "sukilog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SukiLog web player and martial arts analysis tool with XML storage",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

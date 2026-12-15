@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sukilog version="1">
+  <event></event>
+  <location></location>
+  <athletes>
+  <athlete id="e2fd0b7b-a564-44ea-812c-b67512b17edd">
+    <name>Atletas</name>
+    <academy>Dojos</academy>
+    <gender>Masculino</gender>
+    <age></age>
+  </athlete>
+  </athletes>
+  <fights>
+  <fight id="72bbdefe-4fcc-4bd4-ae36-e37889c099a9">
+    <date>2022-01-01</date>
+    <phase>Fase</phase>
+    <athleteA>e2fd0b7b-a564-44ea-812c-b67512b17edd</athleteA>
+    <athleteB>e2fd0b7b-a564-44ea-812c-b67512b17edd</athleteB>
+    <video>https://www.youtube.com/watch?v=3mUlr8grsic</video>
+  </fight>
+  </fights>
+  <marks>
+
+  </marks>
+</sukilog>
